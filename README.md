@@ -19,4 +19,4 @@ In 2023 I built a volleyball app on my own. The Saudi Volleyball Federation adop
 
 ## Links
 
-[Portfolio](https://abdullahalabbas.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dev-abdullah-al-abbas/)
+[Portfolio](https://abdullahalabbas.vercel.app) ([source](https://github.com/AbdullahAlabbas/portfolio)) · [LinkedIn](https://www.linkedin.com/in/dev-abdullah-al-abbas/)
